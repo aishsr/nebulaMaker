@@ -2,7 +2,7 @@
 
 A pixel-art space painting studio built with Python.
 
-Create your own nebula by layering colourful cosmic clouds, scattering stars, and experimenting with light and colour. Each painting is generated interactively using procedural textures, giving every little universe its own character.
+Create your own nebula by layering colorful cosmic clouds, scattering stars, and experimenting with light and color. Each painting is generated interactively using procedural textures, giving every little universe its own character.
 
 <p align="center">
   <img src="my_nebula.jpg" 

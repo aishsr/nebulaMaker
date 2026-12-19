@@ -11,9 +11,6 @@ env/
 .idea/
 .vscode/
 
-# Generated artwork
-my_nebula.png
-my_nebula.jpg
 exports/
 
 # Testing and coverage
